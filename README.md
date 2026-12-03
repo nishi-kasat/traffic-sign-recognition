@@ -61,8 +61,8 @@ Each model/configuration is trained (or reused, in the CNN-crop case) and evalua
 ## Installation
 
 ```bash
-git clone https://github.com/nishi-kasat/traffic-sign-recognition-benchmark
-cd traffic-sign-recognition-benchmark
+git clone https://github.com/nishi-kasat/traffic-sign-recognition
+cd traffic-sign-recognition
 pip install torch torchvision scikit-learn scikit-image opencv-python matplotlib numpy
 ```
 
